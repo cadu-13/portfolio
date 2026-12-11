@@ -21,6 +21,6 @@ Publicado na Vercel (deploy automático a partir da `main`): https://portfolio-c
 - Nunca apagar regras deste arquivo; apenas atualizar o bloco de status.
 
 ## Status Atual
-- **Feito:** site no ar na Vercel (workflow + boneco 3D, saudação por horário, contatos, CV em PDF para download).
+- **Feito:** site no ar na Vercel (workflow + boneco 3D, saudação por horário, contatos, CV em PDF para download) e Vercel Web Analytics no index.html.
 - **Pendente manual:** preencher o "About" do repo no GitHub (descrição, website, topics) — o proxy bloqueia via API.
 - **Próximo passo:** 3 cases com dados fictícios (Radar de Vagas, Minha Carteira, Análise Treinos e Dieta), cada um no seu repo.
